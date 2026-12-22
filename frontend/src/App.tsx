@@ -363,10 +363,10 @@ export function App() {
             </div>
             <div>
               <h1 className="text-base sm:text-lg font-bold tracking-tight text-white">
-                Flash Sale War Room
+                ReserveX
               </h1>
               <p className="text-xs text-slate-400">
-                High-Concurrency Reservation Engine · End-to-End Microservice Dashboard
+                High-Concurrency Reservation Engine
               </p>
             </div>
           </div>
