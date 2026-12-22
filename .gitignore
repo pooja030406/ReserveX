@@ -1,0 +1,14 @@
+@"
+.gradle/
+.idea/
+build/
+out/
+*.class
+*.log
+.env
+local.properties
+node_modules/
+dist/
+.vscode/
+"@ | Set-Content .gitignore
+src/main/resources/application.properties
